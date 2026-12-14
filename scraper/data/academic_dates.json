@@ -1,13 +1,5 @@
 [
   {
-    "id": "academic_dates::fall-semester-2026",
-    "source": "academic_dates",
-    "type": "deadline",
-    "name": "Fall Semester 2026 Dates & Deadlines",
-    "url": "https://academiccalendar.byu.edu/",
-    "text": "Fall Semester 2026 Dates & Deadlines -- BYU academic calendar. Key dates every student must know for Fall Semester 2026:\nFall Semester 2026 runs Sep 02 - Dec 10, 2026.\nAdd/Drop Deadline: Sep 10, 2026\nWithdraw Deadline: Nov 24, 2026\nRegistration Opens: Jun 01, 2026\nMissing the add/drop deadline means classes stay on your record; missing the withdraw deadline means a W or grade is assigned. Full calendar: academiccalendar.byu.edu."
-  },
-  {
     "id": "academic_dates::winter-semester-2027",
     "source": "academic_dates",
     "type": "deadline",

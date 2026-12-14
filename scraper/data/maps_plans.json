@@ -404,6 +404,966 @@
   ],
   "_src": "files/form/1793821745352/Pq6juhoMtiDy.pdf"
  },
+ "Anthropology: Cultural and Linguistic Emphasis (BA)": {
+  "terms": [
+   {
+    "year": 1,
+    "season": "F",
+    "courses": [
+     {
+      "code": "UNIV 101",
+      "credits": 2.0
+     },
+     {
+      "code": "ANTHR 101",
+      "credits": 3.0
+     },
+     {
+      "code": "ANTHR 150",
+      "credits": 0.5
+     }
+    ]
+   },
+   {
+    "year": 1,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ANTHR 110",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ANTHR 304",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ANTHR 305",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 3,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ANTHR 442",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 4,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ANTHR 543",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ANTHR 499",
+      "credits": 3.0
+     }
+    ]
+   }
+  ],
+  "map": [
+   {
+    "year": 1,
+    "season": "F",
+    "items": [
+     {
+      "c": "UNIV 101",
+      "cr": 2.0
+     },
+     {
+      "c": "ANTHR 101",
+      "cr": 3.0
+     },
+     {
+      "c": "ANTHR 150",
+      "cr": 0.5
+     },
+     {
+      "slot": "ge",
+      "label": "First-year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-corner",
+      "label": "Religion Cornerstone course",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 1.5
+     }
+    ],
+    "total": 12.0
+   },
+   {
+    "year": 1,
+    "season": "W",
+    "items": [
+     {
+      "slot": "ge",
+      "label": "First-year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "c": "ANTHR 110",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR 200 level elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-corner",
+      "label": "Religion Cornerstone course",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "items": [
+     {
+      "c": "ANTHR 304",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-corner",
+      "label": "Religion Cornerstone course",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 7.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "items": [
+     {
+      "c": "ANTHR 305",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-elective",
+      "label": "Religion elective",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 7.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 3,
+    "season": "F",
+    "items": [
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-corner",
+      "label": "Religion Cornerstone course",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 7.0
+     }
+    ],
+    "total": 12.0
+   },
+   {
+    "year": 3,
+    "season": "W",
+    "items": [
+     {
+      "c": "ANTHR 442",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-elective",
+      "label": "Religion elective",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 3,
+    "season": "S",
+    "items": [
+     {
+      "slot": "major",
+      "label": "(SPRING/ SUMMER) ANTHR 495",
+      "cr": 6.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     }
+    ],
+    "total": 9.0
+   },
+   {
+    "year": 4,
+    "season": "F",
+    "items": [
+     {
+      "c": "ANTHR 543",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "rel-elective",
+      "label": "Religion elective",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "items": [
+     {
+      "c": "ANTHR 499",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ANTHR elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 6.0
+     }
+    ],
+    "total": 12.0
+   }
+  ],
+  "_src": "files/form/1750890575262/uyApGBXmfSr9.pdf"
+ },
+ "Art & Technology (BA)": {
+  "terms": [
+   {
+    "year": 1,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ART 133",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 102",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 226",
+      "credits": 3.0
+     },
+     {
+      "code": "UNIV 101",
+      "credits": 2.0
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ARTHC 201",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 395R",
+      "credits": 0.5
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ARTHC 202",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 3,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ART 320",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ART 490",
+      "credits": 1.0
+     }
+    ]
+   }
+  ],
+  "map": [
+   {
+    "year": 1,
+    "season": "F",
+    "items": [
+     {
+      "slot": "ge",
+      "label": "First-year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 133",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 102",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 226",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 1.0
+     },
+     {
+      "c": "UNIV 101",
+      "cr": 2.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 1,
+    "season": "W",
+    "items": [
+     {
+      "slot": "ge",
+      "label": "First-year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "Art 200-level courses",
+      "cr": 6.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 6.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "items": [
+     {
+      "c": "ARTHC 201",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "Art 200-level courses",
+      "cr": 6.0
+     },
+     {
+      "c": "ART 395R",
+      "cr": 0.5
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 5.0
+     }
+    ],
+    "total": 14.5
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "items": [
+     {
+      "c": "ARTHC 202",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "Art 200-level courses",
+      "cr": 4.5
+     },
+     {
+      "c": "ART 395R",
+      "cr": 0.5
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 7.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 3,
+    "season": "F",
+    "items": [
+     {
+      "c": "ART 320",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "Emphasis Specific Course",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 395R",
+      "cr": 0.5
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 8.5
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 3,
+    "season": "W",
+    "items": [
+     {
+      "slot": "major",
+      "label": "Emphasis Specific Course or elective",
+      "cr": 6.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 9.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 4,
+    "season": "F",
+    "items": [
+     {
+      "slot": "major",
+      "label": "Emphasis Specific Course or elective",
+      "cr": 6.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 9.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "items": [
+     {
+      "slot": "major",
+      "label": "Emphasis Specific Course or elective",
+      "cr": 6.0
+     },
+     {
+      "c": "ART 490",
+      "cr": 1.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 8.0
+     }
+    ],
+    "total": 15.0
+   }
+  ],
+  "_src": "files/form/1741214423469/XvH4ryWjzKAq.pdf"
+ },
+ "Art Education K-12 (BA)": {
+  "terms": [
+   {
+    "year": 1,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ART 133",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 102",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 226",
+      "credits": 3.0
+     },
+     {
+      "code": "UNIV 101",
+      "credits": 2.0
+     }
+    ]
+   },
+   {
+    "year": 1,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ARTHC 201",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 276",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 326",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ART 210",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 220",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 260",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 215",
+      "credits": 3.0
+     },
+     {
+      "code": "ART 225",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTHC 202",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ART 216",
+      "credits": 1.5
+     },
+     {
+      "code": "ART 217",
+      "credits": 1.5
+     },
+     {
+      "code": "ART 395R",
+      "credits": 0.5
+     },
+     {
+      "code": "SC ED 350",
+      "credits": 2.0
+     },
+     {
+      "code": "CPSE 402",
+      "credits": 2.0
+     }
+    ]
+   },
+   {
+    "year": 3,
+    "season": "F",
+    "courses": [
+     {
+      "code": "SC ED 353",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 339",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 397",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 3,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ARTED 380",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 378",
+      "credits": 3.0
+     },
+     {
+      "code": "ARTED 450",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 4,
+    "season": "F",
+    "courses": [
+     {
+      "code": "ARTED 478",
+      "credits": 3.0
+     }
+    ]
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "courses": [
+     {
+      "code": "ARTED 476R",
+      "credits": 12.0
+     }
+    ]
+   }
+  ],
+  "map": [
+   {
+    "year": 1,
+    "season": "F",
+    "items": [
+     {
+      "slot": "ge",
+      "label": "First Year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 133",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 102",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 226",
+      "cr": 3.0
+     },
+     {
+      "c": "UNIV 101",
+      "cr": 2.0
+     }
+    ],
+    "total": 14.0
+   },
+   {
+    "year": 1,
+    "season": "W",
+    "items": [
+     {
+      "slot": "ge",
+      "label": "First Year Writing or A HTG 100",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTHC 201",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 276",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 326",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.0
+     }
+    ],
+    "total": 16.0
+   },
+   {
+    "year": 2,
+    "season": "F",
+    "items": [
+     {
+      "c": "ART 210",
+      "alts": [
+       "ART 220"
+      ],
+      "cr": 3.0
+     },
+     {
+      "c": "ART 260",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 215",
+      "alts": [
+       "ART 225"
+      ],
+      "cr": 3.0
+     },
+     {
+      "c": "ARTHC 202",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.0
+     }
+    ],
+    "total": 16.0
+   },
+   {
+    "year": 2,
+    "season": "W",
+    "items": [
+     {
+      "c": "ART 210",
+      "alts": [
+       "ART 220"
+      ],
+      "cr": 3.0
+     },
+     {
+      "c": "ART 216",
+      "cr": 1.5
+     },
+     {
+      "c": "ART 217",
+      "cr": 1.5
+     },
+     {
+      "c": "ART 395R",
+      "cr": 0.5
+     },
+     {
+      "c": "SC ED 350",
+      "cr": 2.0
+     },
+     {
+      "c": "CPSE 402",
+      "cr": 2.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 5.0
+     }
+    ],
+    "total": 15.5
+   },
+   {
+    "year": 3,
+    "season": "F",
+    "items": [
+     {
+      "c": "SC ED 353",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 339",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 397",
+      "cr": 3.0
+     },
+     {
+      "c": "ART 395R",
+      "cr": 0.5
+     },
+     {
+      "slot": "major",
+      "label": "ART 300 or 400 level elective",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 4.5
+     }
+    ],
+    "total": 17.0
+   },
+   {
+    "year": 3,
+    "season": "W",
+    "items": [
+     {
+      "c": "ARTED 380",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 378",
+      "cr": 3.0
+     },
+     {
+      "c": "ARTED 450",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 7.0
+     }
+    ],
+    "total": 16.0
+   },
+   {
+    "year": 4,
+    "season": "F",
+    "items": [
+     {
+      "c": "ARTED 478",
+      "cr": 3.0
+     },
+     {
+      "slot": "major",
+      "label": "ART 300 or 400 level electives",
+      "cr": 3.0
+     },
+     {
+      "slot": "ge",
+      "label": "General Education courses",
+      "cr": 9.0
+     }
+    ],
+    "total": 15.0
+   },
+   {
+    "year": 4,
+    "season": "W",
+    "items": [
+     {
+      "c": "ARTED 476R",
+      "cr": 12.0
+     }
+    ],
+    "total": 12.0
+   }
+  ],
+  "_src": "files/form/1741280411880/UiOK0SAnRyQb.pdf"
+ },
  "Asian Studies: China Studies (BA)": {
   "terms": [
    {
